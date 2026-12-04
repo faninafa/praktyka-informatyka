@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Юні шифрувальники</title>
+<link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+<div id="app"></div>
+<footer>Розробка: Хіора Анастасія, студентка-практикантка · <a href="../">усі вправи</a></footer>
+<script>window.ACTIVITY = {
+ "title": "Юні шифрувальники",
+ "subtitle": "Інформатика, 3 клас. Символи і коди",
+ "icon": "🔍",
+ "accent": "#dd6b20",
+ "accent2": "#fffaf0",
+ "kids": true,
+ "intro": "Привіт, шифрувальнику! Виконай 8 завдань і збери зірки ⭐. Якщо помилишся, отримаєш ще одну спробу.",
+ "tasks": [
+  {
+   "type": "multi",
+   "retry": true,
+   "q": "Що з цього є символами? Обери все правильне",
+   "options": [
+    "🚸 дорожній знак",
+    "😊 емодзі",
+    "7 цифра",
+    "♪ нота",
+    "🍎 справжнє яблуко на столі"
+   ],
+   "answers": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "explain": "Символ, це умовне позначення. Справжнє яблуко, це предмет, а не символ."
+  },
+  {
+   "type": "choice",
+   "retry": true,
+   "q": "Як називається заміна одних символів іншими за правилом?",
+   "options": [
+    "малювання",
+    "кодування",
+    "читання",
+    "рахування"
+   ],
+   "answer": 1,
+   "explain": "А повернення повідомлення до звичного вигляду називається декодуванням."
+  },
+  {
+   "type": "input",
+   "retry": true,
+   "q": "Розшифруй слово за таблицею",
+   "html": "Таблиця шифру:<table><tr><td><span style=\"color:#e53e3e;font-size:30px;line-height:1\">●</span><br><b>К</b></td><td><span style=\"color:#3182ce;font-size:30px;line-height:1\">■</span><br><b>О</b></td><td><span style=\"color:#38a169;font-size:30px;line-height:1\">▲</span><br><b>Д</b></td><td><span style=\"color:#d69e2e;font-size:30px;line-height:1\">★</span><br><b>Ш</b></td><td><span style=\"color:#805ad5;font-size:30px;line-height:1\">♥</span><br><b>Л</b></td><td><span style=\"color:#dd6b20;font-size:30px;line-height:1\">◆</span><br><b>А</b></td></tr><tr><td><span style=\"color:#3182ce;font-size:30px;line-height:1\">●</span><br><b>Р</b></td><td><span style=\"color:#e53e3e;font-size:30px;line-height:1\">■</span><br><b>У</b></td><td><span style=\"color:#d69e2e;font-size:30px;line-height:1\">▲</span><br><b>З</b></td><td><span style=\"color:#38a169;font-size:30px;line-height:1\">●</span><br><b>І</b></td><td><span style=\"color:#805ad5;font-size:30px;line-height:1\">■</span><br><b>М</b></td><td><span style=\"color:#dd6b20;font-size:30px;line-height:1\">▲</span><br><b>И</b></td></tr></table><p style=\"font-size:26px\">Слово: <span style=\"color:#e53e3e;font-size:30px;line-height:1\">●</span> <span style=\"color:#3182ce;font-size:30px;line-height:1\">■</span> <span style=\"color:#38a169;font-size:30px;line-height:1\">▲</span></p>",
+   "answers": [
+    "КОД"
+   ],
+   "hint": "Перша фігура, червоне коло.",
+   "explain": "Ура! Ти розшифрував слово КОД."
+  },
+  {
+   "type": "input",
+   "retry": true,
+   "q": "Розшифруй секретне слово",
+   "html": "<table><tr><td><span style=\"color:#e53e3e;font-size:30px;line-height:1\">●</span><br><b>К</b></td><td><span style=\"color:#3182ce;font-size:30px;line-height:1\">■</span><br><b>О</b></td><td><span style=\"color:#38a169;font-size:30px;line-height:1\">▲</span><br><b>Д</b></td><td><span style=\"color:#d69e2e;font-size:30px;line-height:1\">★</span><br><b>Ш</b></td><td><span style=\"color:#805ad5;font-size:30px;line-height:1\">♥</span><br><b>Л</b></td><td><span style=\"color:#dd6b20;font-size:30px;line-height:1\">◆</span><br><b>А</b></td></tr><tr><td><span style=\"color:#3182ce;font-size:30px;line-height:1\">●</span><br><b>Р</b></td><td><span style=\"color:#e53e3e;font-size:30px;line-height:1\">■</span><br><b>У</b></td><td><span style=\"color:#d69e2e;font-size:30px;line-height:1\">▲</span><br><b>З</b></td><td><span style=\"color:#38a169;font-size:30px;line-height:1\">●</span><br><b>І</b></td><td><span style=\"color:#805ad5;font-size:30px;line-height:1\">■</span><br><b>М</b></td><td><span style=\"color:#dd6b20;font-size:30px;line-height:1\">▲</span><br><b>И</b></td></tr></table><p style=\"font-size:26px\">Слово: <span style=\"color:#d69e2e;font-size:30px;line-height:1\">★</span> <span style=\"color:#e53e3e;font-size:30px;line-height:1\">●</span> <span style=\"color:#3182ce;font-size:30px;line-height:1\">■</span> <span style=\"color:#805ad5;font-size:30px;line-height:1\">♥</span> <span style=\"color:#dd6b20;font-size:30px;line-height:1\">◆</span></p>",
+   "answers": [
+    "ШКОЛА"
+   ],
+   "hint": "Жовта зірка, це Ш.",
+   "explain": "Правильно: ШКОЛА!"
+  },
+  {
+   "type": "choice",
+   "retry": true,
+   "q": "Як закодувати слово МИР?",
+   "html": "<table><tr><td><span style=\"color:#e53e3e;font-size:30px;line-height:1\">●</span><br><b>К</b></td><td><span style=\"color:#3182ce;font-size:30px;line-height:1\">■</span><br><b>О</b></td><td><span style=\"color:#38a169;font-size:30px;line-height:1\">▲</span><br><b>Д</b></td><td><span style=\"color:#d69e2e;font-size:30px;line-height:1\">★</span><br><b>Ш</b></td><td><span style=\"color:#805ad5;font-size:30px;line-height:1\">♥</span><br><b>Л</b></td><td><span style=\"color:#dd6b20;font-size:30px;line-height:1\">◆</span><br><b>А</b></td></tr><tr><td><span style=\"color:#3182ce;font-size:30px;line-height:1\">●</span><br><b>Р</b></td><td><span style=\"color:#e53e3e;font-size:30px;line-height:1\">■</span><br><b>У</b></td><td><span style=\"color:#d69e2e;font-size:30px;line-height:1\">▲</span><br><b>З</b></td><td><span style=\"color:#38a169;font-size:30px;line-height:1\">●</span><br><b>І</b></td><td><span style=\"color:#805ad5;font-size:30px;line-height:1\">■</span><br><b>М</b></td><td><span style=\"color:#dd6b20;font-size:30px;line-height:1\">▲</span><br><b>И</b></td></tr></table>",
+   "options": [
+    "<span style=\"color:#805ad5;font-size:30px;line-height:1\">■</span> <span style=\"color:#dd6b20;font-size:30px;line-height:1\">▲</span> <span style=\"color:#3182ce;font-size:30px;line-height:1\">●</span>",
+    "<span style=\"color:#38a169;font-size:30px;line-height:1\">▲</span> <span style=\"color:#3182ce;font-size:30px;line-height:1\">●</span> <span style=\"color:#e53e3e;font-size:30px;line-height:1\">■</span>",
+    "<span style=\"color:#e53e3e;font-size:30px;line-height:1\">●</span> <span style=\"color:#3182ce;font-size:30px;line-height:1\">■</span> <span style=\"color:#805ad5;font-size:30px;line-height:1\">♥</span>"
+   ],
+   "answer": 0,
+   "explain": "М, фіолетовий квадрат; И, помаранчевий трикутник; Р, синє коло."
+  },
+  {
+   "type": "match",
+   "retry": true,
+   "q": "Що означає сигнал світлофора?",
+   "pairs": [
+    [
+     "🔴 червоний",
+     "стій"
+    ],
+    [
+     "🟡 жовтий",
+     "приготуйся"
+    ],
+    [
+     "🟢 зелений",
+     "йди"
+    ]
+   ],
+   "explain": "Світлофор кодує команди кольорами."
+  },
+  {
+   "type": "choice",
+   "retry": true,
+   "q": "Сигнал біди SOS в азбуці Морзе виглядає так:",
+   "options": [
+    "··· ––– ···",
+    "––– ··· –––",
+    "· – · –",
+    "–––––"
+   ],
+   "answer": 0,
+   "explain": "Три короткі сигнали, три довгі, три короткі."
+  },
+  {
+   "type": "choice",
+   "retry": true,
+   "q": "Якими двома символами кодує інформацію комп’ютер?",
+   "options": [
+    "А і Б",
+    "0 і 1",
+    "+ і –",
+    "★ і ●"
+   ],
+   "answer": 1,
+   "explain": "Як лампочка: 0, вимкнено; 1, ввімкнено."
+  }
+ ],
+ "finishTitle": "Ти справжній Юний шифрувальник!"
+};</script>
+<script src="../assets/engine.js"></script>
+</body>
+</html>
